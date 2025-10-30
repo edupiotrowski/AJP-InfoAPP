@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Orçamentos Inteligente",
+  "description": "Um aplicativo web que utiliza IA para gerar orçamentos de reparo de dispositivos eletrônicos de forma automática a partir da descrição do problema pelo usuário.",
+  "requestFramePermissions": []
+}
